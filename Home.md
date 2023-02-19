@@ -1,0 +1,2 @@
+Ortalama Hesaplayıcı wiki
+
